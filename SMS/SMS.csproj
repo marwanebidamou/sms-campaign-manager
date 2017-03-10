@@ -1,0 +1,392 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8F7937CA-2AEB-450D-953A-0AF5BF6B3BB2}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SMS</RootNamespace>
+    <AssemblyName>SMS</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Bunifu_UI_v1.52">
+      <HintPath>..\..\..\..\..\Program Files (x86)\Bunifu Technologies\Bunifu Framework Manager\bin\updates\Bunifu_UI_1.5\Bunifu_UI_v1.52.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="class\BL\ClsEmail.cs" />
+    <Compile Include="class\BL\ClsLOGIN.cs" />
+    <Compile Include="class\BL\ClsSMS.cs" />
+    <Compile Include="class\BL\ClsUser.cs" />
+    <Compile Include="class\BL\My_DataTable_Extensions.cs" />
+    <Compile Include="class\DAL\DataAccessLayer.cs" />
+    <Compile Include="class\Formulaire.cs" />
+    <Compile Include="Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main.Designer.cs">
+      <DependentUpon>Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UCAbout.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCAbout.Designer.cs">
+      <DependentUpon>UCAbout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UCCompagne.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCCompagne.Designer.cs">
+      <DependentUpon>UCCompagne.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UCContact.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCContact.Designer.cs">
+      <DependentUpon>UCContact.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UCEmail.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCEmail.Designer.cs">
+      <DependentUpon>UCEmail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UCLogin.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCLogin.Designer.cs">
+      <DependentUpon>UCLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UCSearchContact.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCSearchContact.Designer.cs">
+      <DependentUpon>UCSearchContact.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UCSearchSegment.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCSearchSegment.Designer.cs">
+      <DependentUpon>UCSearchSegment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UCSegment.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCSegment.Designer.cs">
+      <DependentUpon>UCSegment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UCSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCSetting.Designer.cs">
+      <DependentUpon>UCSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UCSMS.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCSMS.Designer.cs">
+      <DependentUpon>UCSMS.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Main.resx">
+      <DependentUpon>Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCAbout.resx">
+      <DependentUpon>UCAbout.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCCompagne.resx">
+      <DependentUpon>UCCompagne.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCContact.resx">
+      <DependentUpon>UCContact.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCEmail.resx">
+      <DependentUpon>UCEmail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCLogin.resx">
+      <DependentUpon>UCLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCSearchContact.resx">
+      <DependentUpon>UCSearchContact.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCSearchSegment.resx">
+      <DependentUpon>UCSearchSegment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCSegment.resx">
+      <DependentUpon>UCSegment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCSetting.resx">
+      <DependentUpon>UCSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCSMS.resx">
+      <DependentUpon>UCSMS.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\User Group Man Woman_96px_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\User Group Man Woman_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Department_96px_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Conference Background Selected_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\User Groups_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Speech Bubble_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Settings_96px_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Broom_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add User Male_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit User Male_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Remove User Female_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Remove User Male_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Find User Male_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Right_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Left_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add File_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Circled Chevron Left_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Circled Chevron Right_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Circled Chevron first_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Circled Chevron last_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Return_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Plus_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit File_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete_48px_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Search_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Lock_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="class\PL\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\speech_bubble.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\msgbuble.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\msgbuble1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\msgbuble2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\buble.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MsgBox.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\msgObjBox.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\msgObjBox1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\objMsg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sent_48px_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Strike_48px_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Strike_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Email_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sent_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SMS_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>9</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Exit_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Question Mark_48px_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LinkedIn_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Facebook_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Google Plus_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Email_96px_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Domain_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail-sms.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Info_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Microsoft Excel_64px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Key_48px_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Key_48px_11.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
